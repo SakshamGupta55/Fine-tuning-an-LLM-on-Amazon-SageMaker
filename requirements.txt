@@ -1,0 +1,10 @@
+accelerate>=0.16.0,<1
+bitsandbytes>=0.37.0
+boto3
+datasets>=2.10.0,<3
+ipykernel
+numpy
+pandas
+peft==0.3.0
+torch>=2.0.0
+transformers==4.28.1

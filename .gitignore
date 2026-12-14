@@ -1,0 +1,17 @@
+# Files created by the notebook
+dolly-3b-lora/
+lora_model/
+lora_model.tar.gz
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Training and tooling output
+mlruns/
+wandb/
+.vscode/
+.DS_Store
